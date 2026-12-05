@@ -1,0 +1,7 @@
+day,time,transaction_count,total_bill_usd,avg_tip_usd
+Sat,Dinner,87,1778.4,2.99
+Sun,Dinner,76,1627.16,3.26
+Thur,Lunch,61,1077.55,2.77
+Fri,Dinner,12,235.96,2.94
+Fri,Lunch,7,89.92,2.38
+Thur,Dinner,1,18.78,3.0
